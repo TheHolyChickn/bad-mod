@@ -1,0 +1,863 @@
+[
+  {
+    "id": "NECRON_HANDLE",
+    "name": "Necron's Handle",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "DARK_CLAYMORE",
+    "name": "Dark Claymore",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "DYE_NECRON",
+    "name": "Necron Dye",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "WITHER_HELMET",
+    "name": "Wither Helmet",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "WITHER_CHESTPLATE",
+    "name": "Wither Chestplate",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "WITHER_LEGGINGS",
+    "name": "Wither Leggings",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "WITHER_BOOTS",
+    "name": "Wither Boots",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "AUTO_RECOMBOBULATOR",
+    "name": "Auto Recombobulator",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "WITHER_CLOAK",
+    "name": "Wither Cloak Sword",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "STORM_THE_FISH",
+    "name": "Storm the Fish",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 16733525
+  },
+  {
+    "id": "GOLDOR_THE_FISH",
+    "name": "Goldor the Fish",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 16733525
+  },
+  {
+    "id": "MAXOR_THE_FISH",
+    "name": "Maxor the Fish",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 16733525
+  },
+  {
+    "id": "IMPLOSION_SCROLL",
+    "name": "Implosion",
+    "floor": "FLOOR_7",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "SHADOW_WARP_SCROLL",
+    "name": "Shadow Warp",
+    "floor": "FLOOR_7",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "WITHER_SHIELD_SCROLL",
+    "name": "Wither Shield",
+    "floor": "FLOOR_7",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "WITHER_BLOOD",
+    "name": "Wither Blood",
+    "floor": "FLOOR_7",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "WITHER_CATALYST",
+    "name": "Wither Catalyst",
+    "floor": "FLOOR_7",
+    "market": "BAZAAR",
+    "color": 5592575
+  },
+  {
+    "id": "PRECURSOR_GEAR",
+    "name": "Precursor Gear",
+    "floor": "FLOOR_7",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "FIFTH_MASTER_STAR",
+    "name": "Fifth Master Star",
+    "floor": "FLOOR_7",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "SHARD_POWER_DRAGON",
+    "name": "Power Dragon Shard",
+    "floor": "FLOOR_7",
+    "market": "BAZAAR",
+    "color": 16755200
+  },
+  {
+    "id": "SHARD_APEX_DRAGON",
+    "name": "Apex Dragon Shard",
+    "floor": "FLOOR_7",
+    "market": "BAZAAR",
+    "color": 16755200
+  },
+  {
+    "id": "SHARD_WITHER",
+    "name": "Wither Shard",
+    "floor": "FLOOR_7",
+    "market": "BAZAAR",
+    "color": 5592575
+  },
+  {
+    "id": "GIANTS_SWORD",
+    "name": "Giant's Sword",
+    "floor": "FLOOR_6",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "PRECURSOR_EYE",
+    "name": "Precursor Eye",
+    "floor": "FLOOR_6",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "FEL_SKULL",
+    "name": "Fel Skull",
+    "floor": "FLOOR_6",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "SOULWEAVER_GLOVES",
+    "name": "Soulweaver Gloves",
+    "floor": "FLOOR_6",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "SUMMONING_RING",
+    "name": "Summoning Ring",
+    "floor": "FLOOR_6",
+    "market": "AUCTION",
+    "color": 5592575
+  },
+  {
+    "id": "NECROMANCER_LORD_HELMET",
+    "name": "Necromancer Lord Helmet",
+    "floor": "FLOOR_6",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "NECROMANCER_LORD_CHESTPLATE",
+    "name": "Necromancer Lord Chestplate",
+    "floor": "FLOOR_6",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "NECROMANCER_LORD_LEGGINGS",
+    "name": "Necromancer Lord Leggings",
+    "floor": "FLOOR_6",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "NECROMANCER_LORD_BOOTS",
+    "name": "Necromancer Lord Boots",
+    "floor": "FLOOR_6",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "NECROMANCER_SWORD",
+    "name": "Necromancer Sword",
+    "floor": "FLOOR_6",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "GIANT_TOOTH",
+    "name": "Giant Tooth",
+    "floor": "FLOOR_6",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "SADAN_BROOCH",
+    "name": "Sadan's Brooch",
+    "floor": "FLOOR_6",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "FOURTH_MASTER_STAR",
+    "name": "Fourth Master Star",
+    "floor": "FLOOR_6",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "DYE_LIVID",
+    "name": "Livid Dye",
+    "floor": "FLOOR_5",
+    "market": "AUCTION",
+    "color": 11184810
+  },
+  {
+    "id": "SHADOW_FURY",
+    "name": "Shadow Fury",
+    "floor": "FLOOR_5",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "LAST_BREATH",
+    "name": "Last Breath",
+    "floor": "FLOOR_5",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "LIVID_DAGGER",
+    "name": "Livid Dagger",
+    "floor": "FLOOR_5",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "SHADOW_ASSASSIN_HELMET",
+    "name": "Shadow Assassin Helmet",
+    "floor": "FLOOR_5",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "SHADOW_ASSASSIN_CHESTPLATE",
+    "name": "Shadow Assassin Chestplate",
+    "floor": "FLOOR_5",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "SHADOW_ASSASSIN_LEGGINGS",
+    "name": "Shadow Assassin Leggings",
+    "floor": "FLOOR_5",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "SHADOW_ASSASSIN_BOOTS",
+    "name": "Shadow Assassin Boots",
+    "floor": "FLOOR_5",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "SHADOW_ASSASSIN_CLOAK",
+    "name": "Shadow Assassin Cloak",
+    "floor": "FLOOR_5",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "AOTE_STONE",
+    "name": "Warped Stone",
+    "floor": "FLOOR_5",
+    "market": "BAZAAR",
+    "color": 5592575
+  },
+  {
+    "id": "DARK_ORB",
+    "name": "Dark Orb",
+    "floor": "FLOOR_5",
+    "market": "BAZAAR",
+    "color": 5592575
+  },
+  {
+    "id": "THIRD_MASTER_STAR",
+    "name": "Third Master Star",
+    "floor": "FLOOR_5",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "PET_SPIRIT_LEGENDARY",
+    "name": "[Lvl 1] \u00a76Spirit",
+    "floor": "FLOOR_4",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "PET_SPIRIT_EPIC",
+    "name": "[Lvl 1] \u00a75Spirit",
+    "floor": "FLOOR_4",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "THORNS_BOOTS",
+    "name": "Spirit Boots",
+    "floor": "FLOOR_4",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "ITEM_SPIRIT_BOW",
+    "name": "Spirit Shortbow",
+    "floor": "FLOOR_4",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "SPIRIT_SWORD",
+    "name": "Spirit Sword",
+    "floor": "FLOOR_4",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "SPIRIT_WING",
+    "name": "Spirit Wing",
+    "floor": "FLOOR_4",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "SPIRIT_BONE",
+    "name": "Spirit Bone",
+    "floor": "FLOOR_4",
+    "market": "BAZAAR",
+    "color": 5592575
+  },
+  {
+    "id": "SPIRIT_DECOY",
+    "name": "Spirit Stone",
+    "floor": "FLOOR_4",
+    "market": "BAZAAR",
+    "color": 5592575
+  },
+  {
+    "id": "SECOND_MASTER_STAR",
+    "name": "Second Master Star",
+    "floor": "FLOOR_4",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "SHARD_THORN",
+    "name": "Thorn Shard",
+    "floor": "FLOOR_4",
+    "market": "BAZAAR",
+    "color": 16755200
+  },
+  {
+    "id": "ADAPTIVE_HELMET",
+    "name": "Adaptive Helmet",
+    "floor": "FLOOR_3",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "ADAPTIVE_CHESTPLATE",
+    "name": "Adaptive Chestplate",
+    "floor": "FLOOR_3",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "ADAPTIVE_LEGGINGS",
+    "name": "Adaptive Leggings",
+    "floor": "FLOOR_3",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "ADAPTIVE_BOOTS",
+    "name": "Adaptive Boots",
+    "floor": "FLOOR_3",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "SUSPICIOUS_VIAL",
+    "name": "Suspicious Vial",
+    "floor": "FLOOR_3",
+    "market": "BAZAAR",
+    "color": 5592575
+  },
+  {
+    "id": "FIRST_MASTER_STAR",
+    "name": "First Master Star",
+    "floor": "FLOOR_3",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "STONE_BLADE",
+    "name": "Adaptive Blade",
+    "floor": "FLOOR_2",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "ADAPTIVE_BELT",
+    "name": "Adaptive Belt",
+    "floor": "FLOOR_2",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "SCARF_STUDIES",
+    "name": "Scarf's Studies",
+    "floor": "FLOOR_2",
+    "market": "AUCTION",
+    "color": 5592575
+  },
+  {
+    "id": "RED_SCARF",
+    "name": "Red Scarf",
+    "floor": "FLOOR_2",
+    "market": "BAZAAR",
+    "color": 5592575
+  },
+  {
+    "id": "SHARD_SCARF",
+    "name": "Scarf Shard",
+    "floor": "FLOOR_2",
+    "market": "BAZAAR",
+    "color": 16755200
+  },
+  {
+    "id": "BONZO_MASK",
+    "name": "Bonzo's Mask",
+    "floor": "FLOOR_1",
+    "market": "AUCTION",
+    "color": 5592575
+  },
+  {
+    "id": "BONZO_STAFF",
+    "name": "Bonzo's Staff",
+    "floor": "FLOOR_1",
+    "market": "AUCTION",
+    "color": 5592575
+  },
+  {
+    "id": "BALLOON_SNAKE",
+    "name": "Balloon Snake",
+    "floor": "FLOOR_1",
+    "market": "AUCTION",
+    "color": 5592575
+  },
+  {
+    "id": "RED_NOSE",
+    "name": "Red Nose",
+    "floor": "FLOOR_1",
+    "market": "BAZAAR",
+    "color": 5592575
+  },
+  {
+    "id": "MASTER_SKULL_TIER_5",
+    "name": "Master Skull - Tier 5",
+    "floor": "MISC",
+    "market": "AUCTION",
+    "color": 5592575
+  },
+  {
+    "id": "MASTER_SKULL_TIER_4",
+    "name": "Master Skull - Tier 4",
+    "floor": "MISC",
+    "market": "AUCTION",
+    "color": 5635925
+  },
+  {
+    "id": "MASTER_SKULL_TIER_3",
+    "name": "Master Skull - Tier 3",
+    "floor": "MISC",
+    "market": "AUCTION",
+    "color": 5635925
+  },
+  {
+    "id": "MASTER_SKULL_TIER_2",
+    "name": "Master Skull - Tier 2",
+    "floor": "MISC",
+    "market": "AUCTION",
+    "color": 16777215
+  },
+  {
+    "id": "MASTER_SKULL_TIER_1",
+    "name": "Master Skull - Tier 1",
+    "floor": "MISC",
+    "market": "AUCTION",
+    "color": 16777215
+  },
+  {
+    "id": "ENCHANTMENT_THUNDERLORD_7",
+    "name": "Thunderlord VII",
+    "floor": "BOOKS",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "ENCHANTMENT_OVERLOAD_1",
+    "name": "Overload I",
+    "floor": "BOOKS",
+    "market": "BAZAAR",
+    "color": 16777215
+  },
+  {
+    "id": "ENCHANTMENT_REJUVENATE_3",
+    "name": "Rejuvenate III",
+    "floor": "BOOKS",
+    "market": "BAZAAR",
+    "color": 16777215
+  },
+  {
+    "id": "ENCHANTMENT_REJUVENATE_2",
+    "name": "Rejuvenate II",
+    "floor": "BOOKS",
+    "market": "BAZAAR",
+    "color": 16777215
+  },
+  {
+    "id": "ENCHANTMENT_REJUVENATE_1",
+    "name": "Rejuvenate I",
+    "floor": "BOOKS",
+    "market": "BAZAAR",
+    "color": 16777215
+  },
+  {
+    "id": "ENCHANTMENT_FEATHER_FALLING_7",
+    "name": "Feather Falling VII",
+    "floor": "BOOKS",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "ENCHANTMENT_FEATHER_FALLING_6",
+    "name": "Feather Falling VI",
+    "floor": "BOOKS",
+    "market": "BAZAAR",
+    "color": 5592575
+  },
+  {
+    "id": "ENCHANTMENT_INFINITE_QUIVER_7",
+    "name": "Infinite Quiver VII",
+    "floor": "BOOKS",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "ENCHANTMENT_INFINITE_QUIVER_6",
+    "name": "Infinite Quiver VI",
+    "floor": "BOOKS",
+    "market": "BAZAAR",
+    "color": 5592575
+  },
+  {
+    "id": "ENCHANTMENT_LETHALITY_6",
+    "name": "Lethality VI",
+    "floor": "BOOKS",
+    "market": "BAZAAR",
+    "color": 5592575
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_ONE_FOR_ALL_1",
+    "name": "One For All I",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_SOUL_EATER_1",
+    "name": "Soul Eater I",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_SWARM_1",
+    "name": "Swarm I",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_REND_2",
+    "name": "Rend II",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_REND_1",
+    "name": "Rend I",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_LEGION_1",
+    "name": "Legion I",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_LAST_STAND_2",
+    "name": "Last Stand II",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_LAST_STAND_1",
+    "name": "Last Stand I",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_WISE_2",
+    "name": "Ultimate Wise II",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_WISE_1",
+    "name": "Ultimate Wise I",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_WISDOM_2",
+    "name": "Wisdom II",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_WISDOM_1",
+    "name": "Wisdom I",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_BANK_3",
+    "name": "Bank III",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_BANK_2",
+    "name": "Bank II",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_BANK_1",
+    "name": "Bank I",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_2",
+    "name": "No Pain No Gain II",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1",
+    "name": "No Pain No Gain I",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_COMBO_2",
+    "name": "Combo II",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_COMBO_1",
+    "name": "Combo I",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_JERRY_3",
+    "name": "Ultimate Jerry III",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_JERRY_2",
+    "name": "Ultimate Jerry II",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ENCHANTMENT_ULTIMATE_JERRY_1",
+    "name": "Ultimate Jerry I",
+    "floor": "ULTS",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "RECOMBOBULATOR_3000",
+    "name": "Recombobulator 3000",
+    "floor": "MISC",
+    "market": "BAZAAR",
+    "color": 16755200
+  },
+  {
+    "id": "FUMING_POTATO_BOOK",
+    "name": "Fuming Potato Book",
+    "floor": "MISC",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "HOT_POTATO_BOOK",
+    "name": "Hot Potato Book",
+    "floor": "MISC",
+    "market": "BAZAAR",
+    "color": 11141290
+  },
+  {
+    "id": "NECROMANCER_BROOCH",
+    "name": "Necromancer's Brooch",
+    "floor": "MISC",
+    "market": "BAZAAR",
+    "color": 5592575
+  },
+  {
+    "id": "ESSENCE_WITHER",
+    "name": "Wither Essence",
+    "floor": "MISC",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "ESSENCE_UNDEAD",
+    "name": "Undead Essence",
+    "floor": "MISC",
+    "market": "BAZAAR",
+    "color": 16733695
+  },
+  {
+    "id": "DUNGEON_CHEST_KEY",
+    "name": "Dungeon Chest Key",
+    "floor": "MISC",
+    "market": "BAZAAR",
+    "color": 5592575
+  },
+  {
+    "id": "SHINY_NECRON_HANDLE",
+    "name": "Shiny Necron's Handle",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "SHINY_WITHER_HELMET",
+    "name": "Shiny Wither Helmet",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "SHINY_WITHER_CHESTPLATE",
+    "name": "Shiny Wither Chestplate",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "SHINY_WITHER_LEGGINGS",
+    "name": "Shiny Wither Leggings",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "SHINY_WITHER_BOOTS",
+    "name": "Shiny Wither Boots",
+    "floor": "FLOOR_7",
+    "market": "AUCTION",
+    "color": 16755200
+  },
+  {
+    "id": "SPIRIT_MASK",
+    "name": "Spirit Mask",
+    "floor": "FLOOR_4",
+    "market": "AUCTION",
+    "color": 11141290
+  },
+  {
+    "id": "SHARD_BONZO",
+    "name": "Bonzo Shard",
+    "floor": "FLOOR_1",
+    "market": "BAZAAR",
+    "color": 11141290
+  }
+]

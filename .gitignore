@@ -1,0 +1,9 @@
+.gradle/
+build/
+run/
+logs/
+config/
+badmod-debug/
+hypixel-api-key.txt
+.idea/
+*.iml

@@ -1,0 +1,7 @@
+{
+ "schemaVersion":1, "id":"badmod", "version":"${version}", "name":"Bad Mod",
+ "description":"Croesus profit overlays, custom pricing, distinguished loot and purchase-confirmed tracking.", "environment":"client", "license":"MIT",
+ "entrypoints":{"client":["dev.badmod.client.BadModClient"]},
+ "mixins":[{"config":"badmod.client.mixins.json","environment":"client"}],
+ "depends":{"fabricloader":">=0.20.1","minecraft":"~26.2","java":">=25","fabric-api":"*"}
+}

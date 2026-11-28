@@ -1,0 +1,765 @@
+{
+  "runs": [
+    {
+      "type": "DUNGEON",
+      "run_id": "run-0",
+      "completion_ts": 1795792220775,
+      "dungeon_type": "master_catacombs",
+      "dungeon_tier": 6
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-1",
+      "completion_ts": 1795758866806,
+      "dungeon_type": "master_catacombs",
+      "dungeon_tier": 6
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-2",
+      "completion_ts": 1795756540088,
+      "dungeon_type": "master_catacombs",
+      "dungeon_tier": 6
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-3",
+      "completion_ts": 1795753802529,
+      "dungeon_type": "master_catacombs",
+      "dungeon_tier": 6
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-4",
+      "completion_ts": 1795752042934,
+      "dungeon_type": "master_catacombs",
+      "dungeon_tier": 6
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-5",
+      "completion_ts": 1795751555285,
+      "dungeon_type": "master_catacombs",
+      "dungeon_tier": 6
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-6",
+      "completion_ts": 1795750241176,
+      "dungeon_type": "master_catacombs",
+      "dungeon_tier": 7
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-7",
+      "completion_ts": 1795793182442,
+      "dungeon_type": "master_catacombs",
+      "dungeon_tier": 6
+    }
+  ],
+  "chests": [
+    {
+      "type": "DUNGEON",
+      "run_id": "run-6",
+      "chest_id": "chest-0",
+      "treasure_type": "wood",
+      "rewards": {
+        "rewards": [
+          "feather_falling_6",
+          "infinite_quiver_6",
+          "ESSENCE:UNDEAD:38",
+          "ESSENCE:WITHER:32"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 167,
+      "shiny_eligible": true,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-6",
+      "chest_id": "chest-1",
+      "treasure_type": "gold",
+      "rewards": {
+        "rewards": [
+          "feather_falling_6",
+          "bank_1",
+          "ESSENCE:UNDEAD:59",
+          "ESSENCE:WITHER:45"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 229,
+      "shiny_eligible": true,
+      "paid": true,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-5",
+      "chest_id": "chest-2",
+      "treasure_type": "wood",
+      "rewards": {
+        "rewards": [
+          "rejuvenate_1",
+          "bank_1",
+          "ESSENCE:UNDEAD:27",
+          "ESSENCE:WITHER:29"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 167,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-5",
+      "chest_id": "chest-3",
+      "treasure_type": "gold",
+      "rewards": {
+        "rewards": [
+          "rejuvenate_1",
+          "combo_1",
+          "ESSENCE:UNDEAD:61",
+          "ESSENCE:WITHER:42"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 229,
+      "shiny_eligible": false,
+      "paid": true,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-5",
+      "chest_id": "chest-4",
+      "treasure_type": "diamond",
+      "rewards": {
+        "rewards": [
+          "wise_1",
+          "hot_potato_book",
+          "ESSENCE:UNDEAD:69",
+          "ESSENCE:WITHER:56"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 275,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-5",
+      "chest_id": "chest-5",
+      "treasure_type": "emerald",
+      "rewards": {
+        "rewards": [
+          "wise_1",
+          "hot_potato_book",
+          "rejuvenate_2",
+          "ESSENCE:UNDEAD:80",
+          "ESSENCE:WITHER:61"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 322,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-5",
+      "chest_id": "chest-6",
+      "treasure_type": "obsidian",
+      "rewards": {
+        "rewards": [
+          "sadan_brooch",
+          "wise_1",
+          "bank_2",
+          "ESSENCE:UNDEAD:94",
+          "ESSENCE:WITHER:71"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 399,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-4",
+      "chest_id": "chest-7",
+      "treasure_type": "wood",
+      "rewards": {
+        "rewards": [
+          "feather_falling_6",
+          "bank_1",
+          "ESSENCE:UNDEAD:24",
+          "ESSENCE:WITHER:30"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 174,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-4",
+      "chest_id": "chest-8",
+      "treasure_type": "gold",
+      "rewards": {
+        "rewards": [
+          "bank_1",
+          "rejuvenate_1",
+          "infinite_quiver_6",
+          "ESSENCE:UNDEAD:49",
+          "ESSENCE:WITHER:35"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 239,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-4",
+      "chest_id": "chest-9",
+      "treasure_type": "diamond",
+      "rewards": {
+        "rewards": [
+          "wisdom_1",
+          "bank_1",
+          "wise_1",
+          "ESSENCE:UNDEAD:63",
+          "ESSENCE:WITHER:54"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 288,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-4",
+      "chest_id": "chest-10",
+      "treasure_type": "emerald",
+      "rewards": {
+        "rewards": [
+          "giant_tooth_1",
+          "rejuvenate_2",
+          "infinite_quiver_6",
+          "ESSENCE:UNDEAD:107",
+          "ESSENCE:WITHER:62"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 336,
+      "shiny_eligible": false,
+      "paid": true,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-4",
+      "chest_id": "chest-11",
+      "treasure_type": "obsidian",
+      "rewards": {
+        "rewards": [
+          "no_pain_no_gain_1",
+          "rejuvenate_2",
+          "hot_potato_book",
+          "ESSENCE:UNDEAD:93",
+          "ESSENCE:WITHER:77"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 417,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-4",
+      "chest_id": "chest-12",
+      "treasure_type": "bedrock",
+      "rewards": {
+        "rewards": [
+          "necromancer_leggings",
+          "giant_tooth_1",
+          "ESSENCE:UNDEAD:113",
+          "ESSENCE:WITHER:93"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 466,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-3",
+      "chest_id": "chest-13",
+      "treasure_type": "wood",
+      "rewards": {
+        "rewards": [
+          "feather_falling_6",
+          "infinite_quiver_6",
+          "ESSENCE:UNDEAD:38",
+          "ESSENCE:WITHER:31"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 167,
+      "shiny_eligible": false,
+      "paid": true,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-3",
+      "chest_id": "chest-14",
+      "treasure_type": "gold",
+      "rewards": {
+        "rewards": [
+          "feather_falling_6",
+          "bank_1",
+          "ESSENCE:UNDEAD:49",
+          "ESSENCE:WITHER:42"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 229,
+      "shiny_eligible": false,
+      "paid": true,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-3",
+      "chest_id": "chest-15",
+      "treasure_type": "diamond",
+      "rewards": {
+        "rewards": [
+          "feather_falling_6",
+          "wise_1",
+          "combo_1",
+          "ESSENCE:UNDEAD:69",
+          "ESSENCE:WITHER:52"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 275,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-2",
+      "chest_id": "chest-16",
+      "treasure_type": "wood",
+      "rewards": {
+        "rewards": [
+          "rejuvenate_1",
+          "bank_1",
+          "ESSENCE:UNDEAD:27",
+          "ESSENCE:WITHER:29"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 167,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-2",
+      "chest_id": "chest-17",
+      "treasure_type": "gold",
+      "rewards": {
+        "rewards": [
+          "rejuvenate_1",
+          "wisdom_1",
+          "ESSENCE:UNDEAD:53",
+          "ESSENCE:WITHER:44"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 229,
+      "shiny_eligible": false,
+      "paid": true,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-2",
+      "chest_id": "chest-18",
+      "treasure_type": "diamond",
+      "rewards": {
+        "rewards": [
+          "combo_1",
+          "infinite_quiver_6",
+          "rejuvenate_1",
+          "ESSENCE:UNDEAD:69",
+          "ESSENCE:WITHER:54"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 275,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-2",
+      "chest_id": "chest-19",
+      "treasure_type": "emerald",
+      "rewards": {
+        "rewards": [
+          "giant_tooth_1",
+          "rejuvenate_2",
+          "wisdom_1",
+          "ESSENCE:UNDEAD:80",
+          "ESSENCE:WITHER:61"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 322,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-1",
+      "chest_id": "chest-20",
+      "treasure_type": "wood",
+      "rewards": {
+        "rewards": [
+          "infinite_quiver_6",
+          "bank_1",
+          "ESSENCE:WITHER:29",
+          "ESSENCE:UNDEAD:27"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 167,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-1",
+      "chest_id": "chest-21",
+      "treasure_type": "gold",
+      "rewards": {
+        "rewards": [
+          "wise_1",
+          "combo_1",
+          "ESSENCE:WITHER:38",
+          "ESSENCE:UNDEAD:49"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 229,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-1",
+      "chest_id": "chest-22",
+      "treasure_type": "diamond",
+      "rewards": {
+        "rewards": [
+          "wise_1",
+          "giant_tooth_1",
+          "ESSENCE:WITHER:56",
+          "ESSENCE:UNDEAD:69"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 275,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-1",
+      "chest_id": "chest-23",
+      "treasure_type": "emerald",
+      "rewards": {
+        "rewards": [
+          "feather_falling_6",
+          "bank_1",
+          "infinite_quiver_6",
+          "ESSENCE:WITHER:65",
+          "ESSENCE:UNDEAD:80"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 322,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-1",
+      "chest_id": "chest-24",
+      "treasure_type": "obsidian",
+      "rewards": {
+        "rewards": [
+          "soulweaver_gloves",
+          "rejuvenate_2",
+          "ESSENCE:WITHER:78",
+          "ESSENCE:UNDEAD:94"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 399,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-0",
+      "chest_id": "chest-25",
+      "treasure_type": "wood",
+      "rewards": {
+        "rewards": [
+          "bank_1",
+          "feather_falling_6",
+          "ESSENCE:UNDEAD:27",
+          "ESSENCE:WITHER:29"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 167,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-0",
+      "chest_id": "chest-26",
+      "treasure_type": "gold",
+      "rewards": {
+        "rewards": [
+          "wisdom_1",
+          "feather_falling_6",
+          "ESSENCE:UNDEAD:49",
+          "ESSENCE:WITHER:42"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 229,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-0",
+      "chest_id": "chest-27",
+      "treasure_type": "diamond",
+      "rewards": {
+        "rewards": [
+          "wisdom_1",
+          "feather_falling_6",
+          "combo_1",
+          "ESSENCE:UNDEAD:69",
+          "ESSENCE:WITHER:52"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 275,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-0",
+      "chest_id": "chest-28",
+      "treasure_type": "emerald",
+      "rewards": {
+        "rewards": [
+          "wise_1",
+          "infinite_quiver_6",
+          "rejuvenate_2",
+          "ESSENCE:UNDEAD:80",
+          "ESSENCE:WITHER:65"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 322,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-0",
+      "chest_id": "chest-29",
+      "treasure_type": "obsidian",
+      "rewards": {
+        "rewards": [
+          "wisdom_1",
+          "sadan_brooch",
+          "rejuvenate_2",
+          "ESSENCE:UNDEAD:94",
+          "ESSENCE:WITHER:71"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 399,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-7",
+      "chest_id": "chest-30",
+      "treasure_type": "wood",
+      "rewards": {
+        "rewards": [
+          "rejuvenate_1",
+          "feather_falling_6",
+          "ESSENCE:WITHER:32",
+          "ESSENCE:UNDEAD:24"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 174,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-7",
+      "chest_id": "chest-31",
+      "treasure_type": "gold",
+      "rewards": {
+        "rewards": [
+          "feather_falling_6",
+          "hot_potato_book",
+          "ESSENCE:WITHER:37",
+          "ESSENCE:UNDEAD:49"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 239,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-7",
+      "chest_id": "chest-32",
+      "treasure_type": "diamond",
+      "rewards": {
+        "rewards": [
+          "combo_1",
+          "wise_1",
+          "rejuvenate_1",
+          "ESSENCE:WITHER:54",
+          "ESSENCE:UNDEAD:63"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 288,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-7",
+      "chest_id": "chest-33",
+      "treasure_type": "emerald",
+      "rewards": {
+        "rewards": [
+          "feather_falling_6",
+          "bank_1",
+          "rejuvenate_2",
+          "master_jerry_2",
+          "ESSENCE:WITHER:62",
+          "ESSENCE:UNDEAD:84"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 336,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-7",
+      "chest_id": "chest-34",
+      "treasure_type": "obsidian",
+      "rewards": {
+        "rewards": [
+          "recombobulator_3000",
+          "last_stand_1",
+          "rejuvenate_2",
+          "ESSENCE:WITHER:70",
+          "ESSENCE:UNDEAD:93"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 417,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    },
+    {
+      "type": "DUNGEON",
+      "run_id": "run-7",
+      "chest_id": "chest-35",
+      "treasure_type": "bedrock",
+      "rewards": {
+        "rewards": [
+          "wisdom_2",
+          "last_stand_2",
+          "combo_2",
+          "master_jerry_3",
+          "ESSENCE:WITHER:93",
+          "ESSENCE:UNDEAD:113"
+        ],
+        "rolled_rng_meter_randomly": false
+      },
+      "quality": 466,
+      "shiny_eligible": false,
+      "paid": false,
+      "rerolls": 0
+    }
+  ]
+}

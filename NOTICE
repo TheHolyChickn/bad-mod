@@ -1,0 +1,13 @@
+Bad Mod is a new Fabric 26.2 implementation inspired by Good Mod.
+Menu recognition and the initial item catalog are derived from:
+https://github.com/TheHolyChickn/good-mod
+Copyright (c) 2024 The Holy Chicken. MIT License (LICENSE-GOOD-MOD).
+The inherited menu assumptions require verification on the current server.
+
+Chest-cost data in src/main/resources/badmod/chest-costs.json was compiled from
+Hypixel SkyBlock Wiki's normal and Master Mode floor loot tables, checked 2026-11-27.
+https://hypixelskyblock.minecraft.wiki/w/Dungeon_Reward_Chest
+Each floor's source URL is preserved in the data file. Only item identities and
+numeric base/added costs are retained; the calculator is an independent implementation.
+The source wiki credits its contributors and licenses its content under CC BY-NC-SA 3.0:
+https://creativecommons.org/licenses/by-nc-sa/3.0/

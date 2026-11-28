@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.badmod.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ContainerScreenAccessor",
+    "PurchaseClickMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

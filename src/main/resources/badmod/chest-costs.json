@@ -1,0 +1,1717 @@
+{
+  "checked": "2026-11-27",
+  "formula": "base + sum(added[item] * quantity)",
+  "floors": {
+    "F1": {
+      "source": "https://hypixelskyblock.minecraft.wiki/w/The_Catacombs_-_Floor_I/Loot",
+      "chests": {
+        "wood": {
+          "base": 0,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "NECROMANCER_BROOCH": 0
+          }
+        },
+        "gold": {
+          "base": 25000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0
+          }
+        },
+        "diamond": {
+          "base": 50000,
+          "added": {
+            "BALLOON_SNAKE": 0,
+            "BONZO_MASK": 1000000,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "RED_NOSE": 0
+          }
+        },
+        "emerald": {
+          "base": 100000,
+          "added": {
+            "BALLOON_SNAKE": 0,
+            "BONZO_MASK": 1000000,
+            "BONZO_STAFF": 2000000,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 1000000,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "RED_NOSE": 0
+          }
+        },
+        "obsidian": {
+          "base": 250000,
+          "added": {
+            "BALLOON_SNAKE": 0,
+            "BONZO_MASK": 1000000,
+            "BONZO_STAFF": 2000000,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 1000000,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "RECOMBOBULATOR_3000": 5000000,
+            "RED_NOSE": 0
+          }
+        }
+      }
+    },
+    "F2": {
+      "source": "https://hypixelskyblock.minecraft.wiki/w/The_Catacombs_-_Floor_II/Loot",
+      "chests": {
+        "wood": {
+          "base": 0,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "NECROMANCER_BROOCH": 0
+          }
+        },
+        "gold": {
+          "base": 50000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "SCARF_STUDIES": 0
+          }
+        },
+        "diamond": {
+          "base": 100000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "RED_SCARF": 0,
+            "SCARF_STUDIES": 0
+          }
+        },
+        "emerald": {
+          "base": 200000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 750000,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "RED_SCARF": 0,
+            "SCARF_STUDIES": 0,
+            "STONE_BLADE": 1000000
+          }
+        },
+        "obsidian": {
+          "base": 500000,
+          "added": {
+            "ADAPTIVE_BELT": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 750000,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "RECOMBOBULATOR_3000": 5000000,
+            "RED_SCARF": 0,
+            "SCARF_STUDIES": 0,
+            "STONE_BLADE": 1000000
+          }
+        }
+      }
+    },
+    "F3": {
+      "source": "https://hypixelskyblock.minecraft.wiki/w/The_Catacombs_-_Floor_III/Loot",
+      "chests": {
+        "wood": {
+          "base": 0,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "NECROMANCER_BROOCH": 0
+          }
+        },
+        "gold": {
+          "base": 100000,
+          "added": {
+            "ADAPTIVE_BOOTS": 0,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0
+          }
+        },
+        "diamond": {
+          "base": 250000,
+          "added": {
+            "ADAPTIVE_BOOTS": 0,
+            "ADAPTIVE_HELMET": 250000,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "SUSPICIOUS_VIAL": 0
+          }
+        },
+        "emerald": {
+          "base": 500000,
+          "added": {
+            "ADAPTIVE_BOOTS": 0,
+            "ADAPTIVE_CHESTPLATE": 1500000,
+            "ADAPTIVE_HELMET": 0,
+            "ADAPTIVE_LEGGINGS": 500000,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 500000,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "SUSPICIOUS_VIAL": 0
+          }
+        },
+        "obsidian": {
+          "base": 1000000,
+          "added": {
+            "ADAPTIVE_BOOTS": 0,
+            "ADAPTIVE_CHESTPLATE": 1000000,
+            "ADAPTIVE_HELMET": 0,
+            "ADAPTIVE_LEGGINGS": 0,
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_2": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 500000,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "RECOMBOBULATOR_3000": 5000000,
+            "SUSPICIOUS_VIAL": 0
+          }
+        }
+      }
+    },
+    "F4": {
+      "source": "https://hypixelskyblock.minecraft.wiki/w/The_Catacombs_-_Floor_IV/Loot",
+      "chests": {
+        "wood": {
+          "base": 0,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0
+          }
+        },
+        "gold": {
+          "base": 100000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_REND_1": 400000,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0
+          }
+        },
+        "diamond": {
+          "base": 250000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_REND_1": 250000,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "PET_SPIRIT_EPIC": 750000,
+            "SPIRIT_DECOY": 500000
+          }
+        },
+        "emerald": {
+          "base": 500000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_REND_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 500000,
+            "HOT_POTATO_BOOK": 0,
+            "PET_SPIRIT_LEGENDARY": 4500000,
+            "SPIRIT_BONE": 0,
+            "SPIRIT_DECOY": 500000,
+            "THORNS_BOOTS": 3000000
+          }
+        },
+        "obsidian": {
+          "base": 1000000,
+          "added": {
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_2": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_REND_2": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 500000,
+            "HOT_POTATO_BOOK": 0,
+            "ITEM_SPIRIT_BOW": 3000000,
+            "PET_SPIRIT_LEGENDARY": 4000000,
+            "RECOMBOBULATOR_3000": 5000000,
+            "SPIRIT_BONE": 500000,
+            "SPIRIT_DECOY": 500000,
+            "SPIRIT_SWORD": 2000000,
+            "SPIRIT_WING": 1000000,
+            "THORNS_BOOTS": 3000000
+          }
+        }
+      }
+    },
+    "F5": {
+      "source": "https://hypixelskyblock.minecraft.wiki/w/The_Catacombs_-_Floor_V/Loot",
+      "chests": {
+        "wood": {
+          "base": 0,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0
+          }
+        },
+        "gold": {
+          "base": 100000,
+          "added": {
+            "DARK_ORB": 150000,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_LETHALITY_6": 0,
+            "ENCHANTMENT_OVERLOAD_1": 150000,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0
+          }
+        },
+        "diamond": {
+          "base": 250000,
+          "added": {
+            "DARK_ORB": 0,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_LETHALITY_6": 0,
+            "ENCHANTMENT_OVERLOAD_1": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_LEGION_1": 750000,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "SHADOW_ASSASSIN_BOOTS": 1250000
+          }
+        },
+        "emerald": {
+          "base": 500000,
+          "added": {
+            "AOTE_STONE": 4500000,
+            "DARK_ORB": 0,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_LETHALITY_6": 0,
+            "ENCHANTMENT_OVERLOAD_1": 0,
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_LEGION_1": 500000,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 500000,
+            "HOT_POTATO_BOOK": 0,
+            "SHADOW_ASSASSIN_BOOTS": 1000000,
+            "SHADOW_ASSASSIN_HELMET": 1500000
+          }
+        },
+        "obsidian": {
+          "base": 1000000,
+          "added": {
+            "AOTE_STONE": 4000000,
+            "DARK_ORB": 0,
+            "ENCHANTMENT_LETHALITY_6": 0,
+            "ENCHANTMENT_OVERLOAD_1": 0,
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_2": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_LEGION_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 0,
+            "HOT_POTATO_BOOK": 0,
+            "LIVID_DAGGER": 6000000,
+            "RECOMBOBULATOR_3000": 5000000,
+            "SHADOW_ASSASSIN_BOOTS": 500000,
+            "SHADOW_ASSASSIN_CLOAK": 1500000,
+            "SHADOW_ASSASSIN_HELMET": 1000000,
+            "SHADOW_ASSASSIN_LEGGINGS": 3000000
+          }
+        },
+        "bedrock": {
+          "base": 2000000,
+          "added": {
+            "AOTE_STONE": 3000000,
+            "DARK_ORB": 0,
+            "ENCHANTMENT_LETHALITY_6": 0,
+            "ENCHANTMENT_OVERLOAD_1": 0,
+            "ENCHANTMENT_REJUVENATE_3": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_3": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_2": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_3": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_2": 0,
+            "ENCHANTMENT_ULTIMATE_LEGION_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_2": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_2": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_2": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 0,
+            "LAST_BREATH": 5000000,
+            "LIVID_DAGGER": 5000000,
+            "RECOMBOBULATOR_3000": 4000000,
+            "SHADOW_ASSASSIN_BOOTS": 0,
+            "SHADOW_ASSASSIN_CHESTPLATE": 4000000,
+            "SHADOW_ASSASSIN_CLOAK": 500000,
+            "SHADOW_ASSASSIN_HELMET": 0,
+            "SHADOW_ASSASSIN_LEGGINGS": 2000000,
+            "SHADOW_FURY": 13000000
+          }
+        }
+      }
+    },
+    "F6": {
+      "source": "https://hypixelskyblock.minecraft.wiki/w/The_Catacombs_-_Floor_VI/Loot",
+      "chests": {
+        "wood": {
+          "base": 0,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0
+          }
+        },
+        "gold": {
+          "base": 100000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_SWARM_1": 400000,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "GIANT_TOOTH": 400000,
+            "HOT_POTATO_BOOK": 0
+          }
+        },
+        "diamond": {
+          "base": 250000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_SWARM_1": 250000,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "GIANT_TOOTH": 250000,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_LORD_BOOTS": 1250000
+          }
+        },
+        "emerald": {
+          "base": 500000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_SWARM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "GIANT_TOOTH": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_LORD_BOOTS": 1000000,
+            "NECROMANCER_LORD_HELMET": 1500000,
+            "SADAN_BROOCH": 1000000
+          }
+        },
+        "obsidian": {
+          "base": 1000000,
+          "added": {
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_2": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_SWARM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 0,
+            "GIANT_TOOTH": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_LORD_BOOTS": 500000,
+            "NECROMANCER_LORD_HELMET": 1000000,
+            "NECROMANCER_LORD_LEGGINGS": 3000000,
+            "NECROMANCER_SWORD": 9000000,
+            "RECOMBOBULATOR_3000": 5000000,
+            "SADAN_BROOCH": 500000,
+            "SOULWEAVER_GLOVES": 4000000,
+            "SUMMONING_RING": 11000000
+          }
+        },
+        "bedrock": {
+          "base": 2000000,
+          "added": {
+            "ENCHANTMENT_REJUVENATE_3": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_3": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_2": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_3": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_2": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_2": 0,
+            "ENCHANTMENT_ULTIMATE_SWARM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_2": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_2": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FEL_SKULL": 4000000,
+            "FUMING_POTATO_BOOK": 0,
+            "GIANTS_SWORD": 23000000,
+            "GIANT_TOOTH": 0,
+            "NECROMANCER_LORD_BOOTS": 0,
+            "NECROMANCER_LORD_CHESTPLATE": 8000000,
+            "NECROMANCER_LORD_HELMET": 0,
+            "NECROMANCER_LORD_LEGGINGS": 2000000,
+            "NECROMANCER_SWORD": 8000000,
+            "PRECURSOR_EYE": 28000000,
+            "RECOMBOBULATOR_3000": 4000000,
+            "SADAN_BROOCH": 0,
+            "SOULWEAVER_GLOVES": 3000000,
+            "SUMMONING_RING": 10000000
+          }
+        }
+      }
+    },
+    "F7": {
+      "source": "https://hypixelskyblock.minecraft.wiki/w/The_Catacombs_-_Floor_VII/Loot",
+      "chests": {
+        "wood": {
+          "base": 0,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0
+          }
+        },
+        "gold": {
+          "base": 100000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "PRECURSOR_GEAR": 400000,
+            "WITHER_BOOTS": 2400000,
+            "WITHER_CATALYST": 900000
+          }
+        },
+        "diamond": {
+          "base": 250000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_SOUL_EATER_1": 750000,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "PRECURSOR_GEAR": 250000,
+            "WITHER_BOOTS": 2250000,
+            "WITHER_CATALYST": 750000,
+            "WITHER_HELMET": 3750000
+          }
+        },
+        "emerald": {
+          "base": 500000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_SOUL_EATER_1": 500000,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "PRECURSOR_GEAR": 0,
+            "WITHER_BLOOD": 2000000,
+            "WITHER_BOOTS": 2000000,
+            "WITHER_CATALYST": 500000,
+            "WITHER_CLOAK": 4000000,
+            "WITHER_HELMET": 3500000,
+            "WITHER_LEGGINGS": 5500000
+          }
+        },
+        "obsidian": {
+          "base": 1000000,
+          "added": {
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_2": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_ONE_FOR_ALL_1": 1000000,
+            "ENCHANTMENT_ULTIMATE_SOUL_EATER_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 0,
+            "HOT_POTATO_BOOK": 0,
+            "PRECURSOR_GEAR": 0,
+            "RECOMBOBULATOR_3000": 5000000,
+            "WITHER_BLOOD": 1500000,
+            "WITHER_BOOTS": 1500000,
+            "WITHER_CATALYST": 0,
+            "WITHER_CHESTPLATE": 9000000,
+            "WITHER_CLOAK": 3500000,
+            "WITHER_HELMET": 3000000,
+            "WITHER_LEGGINGS": 5000000
+          }
+        },
+        "bedrock": {
+          "base": 2000000,
+          "added": {
+            "AUTO_RECOMBOBULATOR": 8000000,
+            "ENCHANTMENT_FEATHER_FALLING_7": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_7": 0,
+            "ENCHANTMENT_REJUVENATE_3": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_3": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_2": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_3": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_2": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_2": 0,
+            "ENCHANTMENT_ULTIMATE_ONE_FOR_ALL_1": 0,
+            "ENCHANTMENT_ULTIMATE_SOUL_EATER_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_2": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_2": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 0,
+            "GOLDOR_THE_FISH": 0,
+            "HOT_POTATO_BOOK": 0,
+            "IMPLOSION_SCROLL": 48000000,
+            "MAXOR_THE_FISH": 0,
+            "NECRON_HANDLE": 98000000,
+            "PRECURSOR_GEAR": 0,
+            "RECOMBOBULATOR_3000": 4000000,
+            "SHADOW_WARP_SCROLL": 48000000,
+            "SHARD_WITHER": 0,
+            "STORM_THE_FISH": 0,
+            "WITHER_BLOOD": 1000000,
+            "WITHER_BOOTS": 500000,
+            "WITHER_CATALYST": 0,
+            "WITHER_CHESTPLATE": 8000000,
+            "WITHER_CLOAK": 2500000,
+            "WITHER_HELMET": 2000000,
+            "WITHER_LEGGINGS": 4000000,
+            "WITHER_SHIELD_SCROLL": 48000000
+          }
+        }
+      }
+    },
+    "M1": {
+      "source": "https://hypixelskyblock.minecraft.wiki/w/The_Catacombs_-_Floor_I/Master_Mode_Loot",
+      "chests": {
+        "wood": {
+          "base": 0,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "NECROMANCER_BROOCH": 0
+          }
+        },
+        "gold": {
+          "base": 25000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0
+          }
+        },
+        "diamond": {
+          "base": 50000,
+          "added": {
+            "BALLOON_SNAKE": 0,
+            "BONZO_MASK": 1000000,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "RED_NOSE": 0
+          }
+        },
+        "emerald": {
+          "base": 100000,
+          "added": {
+            "BALLOON_SNAKE": 0,
+            "BONZO_MASK": 1000000,
+            "BONZO_STAFF": 2000000,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 1000000,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "RED_NOSE": 0,
+            "SHARD_BONZO": 0
+          }
+        },
+        "obsidian": {
+          "base": 250000,
+          "added": {
+            "BALLOON_SNAKE": 0,
+            "BONZO_MASK": 1000000,
+            "BONZO_STAFF": 2000000,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 1000000,
+            "HOT_POTATO_BOOK": 0,
+            "MASTER_SKULL_TIER_1": 0,
+            "NECROMANCER_BROOCH": 0,
+            "RECOMBOBULATOR_3000": 5000000,
+            "RED_NOSE": 0,
+            "SHARD_BONZO": 0
+          }
+        }
+      }
+    },
+    "M2": {
+      "source": "https://hypixelskyblock.minecraft.wiki/w/The_Catacombs_-_Floor_II/Master_Mode_Loot",
+      "chests": {
+        "wood": {
+          "base": 0,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "NECROMANCER_BROOCH": 0
+          }
+        },
+        "gold": {
+          "base": 50000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "SCARF_STUDIES": 0
+          }
+        },
+        "diamond": {
+          "base": 100000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "RED_SCARF": 0,
+            "SCARF_STUDIES": 0
+          }
+        },
+        "emerald": {
+          "base": 200000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 750000,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "RED_SCARF": 0,
+            "SCARF_STUDIES": 0,
+            "SHARD_SCARF": 0,
+            "STONE_BLADE": 1000000
+          }
+        },
+        "obsidian": {
+          "base": 500000,
+          "added": {
+            "ADAPTIVE_BELT": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 750000,
+            "HOT_POTATO_BOOK": 0,
+            "MASTER_SKULL_TIER_2": 0,
+            "NECROMANCER_BROOCH": 0,
+            "RECOMBOBULATOR_3000": 5000000,
+            "RED_SCARF": 0,
+            "SCARF_STUDIES": 0,
+            "SHARD_SCARF": 0,
+            "STONE_BLADE": 1000000
+          }
+        }
+      }
+    },
+    "M3": {
+      "source": "https://hypixelskyblock.minecraft.wiki/w/The_Catacombs_-_Floor_III/Master_Mode_Loot",
+      "chests": {
+        "wood": {
+          "base": 0,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "NECROMANCER_BROOCH": 0
+          }
+        },
+        "gold": {
+          "base": 100000,
+          "added": {
+            "ADAPTIVE_BOOTS": 0,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0
+          }
+        },
+        "diamond": {
+          "base": 250000,
+          "added": {
+            "ADAPTIVE_BOOTS": 0,
+            "ADAPTIVE_HELMET": 250000,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "SUSPICIOUS_VIAL": 0
+          }
+        },
+        "emerald": {
+          "base": 500000,
+          "added": {
+            "ADAPTIVE_BOOTS": 0,
+            "ADAPTIVE_CHESTPLATE": 1500000,
+            "ADAPTIVE_HELMET": 0,
+            "ADAPTIVE_LEGGINGS": 500000,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 500000,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "SUSPICIOUS_VIAL": 0
+          }
+        },
+        "obsidian": {
+          "base": 1000000,
+          "added": {
+            "ADAPTIVE_BOOTS": 0,
+            "ADAPTIVE_CHESTPLATE": 1000000,
+            "ADAPTIVE_HELMET": 0,
+            "ADAPTIVE_LEGGINGS": 0,
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_2": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FIRST_MASTER_STAR": 4000000,
+            "FUMING_POTATO_BOOK": 500000,
+            "HOT_POTATO_BOOK": 0,
+            "MASTER_SKULL_TIER_3": 1000000,
+            "NECROMANCER_BROOCH": 0,
+            "RECOMBOBULATOR_3000": 5000000,
+            "SUSPICIOUS_VIAL": 0
+          }
+        }
+      }
+    },
+    "M4": {
+      "source": "https://hypixelskyblock.minecraft.wiki/w/The_Catacombs_-_Floor_IV/Master_Mode_Loot",
+      "chests": {
+        "wood": {
+          "base": 0,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0
+          }
+        },
+        "gold": {
+          "base": 100000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_REND_1": 400000,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0
+          }
+        },
+        "diamond": {
+          "base": 250000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_REND_1": 250000,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_BROOCH": 0,
+            "PET_SPIRIT_EPIC": 750000,
+            "SPIRIT_DECOY": 500000
+          }
+        },
+        "emerald": {
+          "base": 500000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_REND_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 500000,
+            "HOT_POTATO_BOOK": 0,
+            "PET_SPIRIT_LEGENDARY": 4500000,
+            "SHARD_THORN": 0,
+            "SPIRIT_BONE": 1000000,
+            "SPIRIT_DECOY": 500000,
+            "THORNS_BOOTS": 3000000
+          }
+        },
+        "obsidian": {
+          "base": 1000000,
+          "added": {
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_2": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_REND_2": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 500000,
+            "HOT_POTATO_BOOK": 0,
+            "ITEM_SPIRIT_BOW": 3000000,
+            "MASTER_SKULL_TIER_3": 1000000,
+            "PET_SPIRIT_LEGENDARY": 4000000,
+            "RECOMBOBULATOR_3000": 5000000,
+            "SECOND_MASTER_STAR": 5000000,
+            "SHARD_THORN": 0,
+            "SPIRIT_BONE": 500000,
+            "SPIRIT_DECOY": 500000,
+            "SPIRIT_MASK": 14000000,
+            "SPIRIT_SWORD": 2000000,
+            "SPIRIT_WING": 1000000,
+            "THORNS_BOOTS": 3000000
+          }
+        }
+      }
+    },
+    "M5": {
+      "source": "https://hypixelskyblock.minecraft.wiki/w/The_Catacombs_-_Floor_V/Master_Mode_Loot",
+      "chests": {
+        "wood": {
+          "base": 0,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0
+          }
+        },
+        "gold": {
+          "base": 100000,
+          "added": {
+            "DARK_ORB": 150000,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_LETHALITY_6": 0,
+            "ENCHANTMENT_OVERLOAD_1": 150000,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0
+          }
+        },
+        "diamond": {
+          "base": 250000,
+          "added": {
+            "DARK_ORB": 0,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_LETHALITY_6": 0,
+            "ENCHANTMENT_OVERLOAD_1": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_LEGION_1": 750000,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "SHADOW_ASSASSIN_BOOTS": 1250000
+          }
+        },
+        "emerald": {
+          "base": 500000,
+          "added": {
+            "AOTE_STONE": 4500000,
+            "DARK_ORB": 0,
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_LETHALITY_6": 0,
+            "ENCHANTMENT_OVERLOAD_1": 0,
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_LEGION_1": 500000,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 500000,
+            "HOT_POTATO_BOOK": 0,
+            "SHADOW_ASSASSIN_BOOTS": 1000000,
+            "SHADOW_ASSASSIN_HELMET": 1500000
+          }
+        },
+        "obsidian": {
+          "base": 1000000,
+          "added": {
+            "AOTE_STONE": 4000000,
+            "DARK_ORB": 0,
+            "ENCHANTMENT_LETHALITY_6": 0,
+            "ENCHANTMENT_OVERLOAD_1": 0,
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_2": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_LEGION_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 0,
+            "HOT_POTATO_BOOK": 0,
+            "LIVID_DAGGER": 6000000,
+            "MASTER_SKULL_TIER_3": 1000000,
+            "RECOMBOBULATOR_3000": 5000000,
+            "SHADOW_ASSASSIN_BOOTS": 500000,
+            "SHADOW_ASSASSIN_CLOAK": 1500000,
+            "SHADOW_ASSASSIN_HELMET": 1000000,
+            "SHADOW_ASSASSIN_LEGGINGS": 3000000,
+            "THIRD_MASTER_STAR": 0
+          }
+        },
+        "bedrock": {
+          "base": 2000000,
+          "added": {
+            "AOTE_STONE": 3000000,
+            "DARK_ORB": 0,
+            "DYE_LIVID": 0,
+            "ENCHANTMENT_LETHALITY_6": 0,
+            "ENCHANTMENT_OVERLOAD_1": 0,
+            "ENCHANTMENT_REJUVENATE_3": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_3": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_2": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_3": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_2": 0,
+            "ENCHANTMENT_ULTIMATE_LEGION_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_2": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_2": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_2": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FUMING_POTATO_BOOK": 0,
+            "LAST_BREATH": 5000000,
+            "LIVID_DAGGER": 5000000,
+            "MASTER_SKULL_TIER_4": 6000000,
+            "RECOMBOBULATOR_3000": 4000000,
+            "SHADOW_ASSASSIN_BOOTS": 0,
+            "SHADOW_ASSASSIN_CHESTPLATE": 4000000,
+            "SHADOW_ASSASSIN_CLOAK": 500000,
+            "SHADOW_ASSASSIN_HELMET": 0,
+            "SHADOW_ASSASSIN_LEGGINGS": 2000000,
+            "SHADOW_FURY": 13000000,
+            "THIRD_MASTER_STAR": 5000000
+          }
+        }
+      }
+    },
+    "M6": {
+      "source": "https://hypixelskyblock.minecraft.wiki/w/The_Catacombs_-_Floor_VI/Master_Mode_Loot",
+      "chests": {
+        "wood": {
+          "base": 0,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0
+          }
+        },
+        "gold": {
+          "base": 100000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_SWARM_1": 400000,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "GIANT_TOOTH": 400000,
+            "HOT_POTATO_BOOK": 0
+          }
+        },
+        "diamond": {
+          "base": 250000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_SWARM_1": 250000,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "GIANT_TOOTH": 250000,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_LORD_BOOTS": 1250000
+          }
+        },
+        "emerald": {
+          "base": 500000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_SWARM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "GIANT_TOOTH": 0,
+            "HOT_POTATO_BOOK": 0,
+            "NECROMANCER_LORD_BOOTS": 1000000,
+            "NECROMANCER_LORD_HELMET": 1500000,
+            "SADAN_BROOCH": 1000000
+          }
+        },
+        "obsidian": {
+          "base": 1000000,
+          "added": {
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_2": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_SWARM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FOURTH_MASTER_STAR": 7000000,
+            "FUMING_POTATO_BOOK": 0,
+            "GIANT_TOOTH": 0,
+            "HOT_POTATO_BOOK": 0,
+            "MASTER_SKULL_TIER_4": 7000000,
+            "NECROMANCER_LORD_BOOTS": 500000,
+            "NECROMANCER_LORD_HELMET": 1000000,
+            "NECROMANCER_LORD_LEGGINGS": 3000000,
+            "NECROMANCER_SWORD": 9000000,
+            "RECOMBOBULATOR_3000": 5000000,
+            "SADAN_BROOCH": 500000,
+            "SOULWEAVER_GLOVES": 4000000,
+            "SUMMONING_RING": 11000000
+          }
+        },
+        "bedrock": {
+          "base": 2000000,
+          "added": {
+            "ENCHANTMENT_REJUVENATE_3": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_3": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_2": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_3": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_2": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_2": 0,
+            "ENCHANTMENT_ULTIMATE_SWARM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_2": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_2": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FEL_SKULL": 4000000,
+            "FOURTH_MASTER_STAR": 6000000,
+            "FUMING_POTATO_BOOK": 0,
+            "GIANTS_SWORD": 23000000,
+            "GIANT_TOOTH": 0,
+            "MASTER_SKULL_TIER_4": 6000000,
+            "NECROMANCER_LORD_BOOTS": 0,
+            "NECROMANCER_LORD_CHESTPLATE": 8000000,
+            "NECROMANCER_LORD_HELMET": 0,
+            "NECROMANCER_LORD_LEGGINGS": 2000000,
+            "NECROMANCER_SWORD": 8000000,
+            "PRECURSOR_EYE": 28000000,
+            "RECOMBOBULATOR_3000": 4000000,
+            "SADAN_BROOCH": 0,
+            "SOULWEAVER_GLOVES": 3000000,
+            "SUMMONING_RING": 10000000
+          }
+        }
+      }
+    },
+    "M7": {
+      "source": "https://hypixelskyblock.minecraft.wiki/w/The_Catacombs_-_Floor_VII/Master_Mode_Loot",
+      "chests": {
+        "wood": {
+          "base": 0,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0
+          }
+        },
+        "gold": {
+          "base": 100000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "PRECURSOR_GEAR": 400000,
+            "WITHER_BOOTS": 2400000,
+            "WITHER_CATALYST": 900000
+          }
+        },
+        "diamond": {
+          "base": 250000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_1": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_SOUL_EATER_1": 750000,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "PRECURSOR_GEAR": 250000,
+            "WITHER_BOOTS": 2250000,
+            "WITHER_CATALYST": 750000,
+            "WITHER_HELMET": 3750000
+          }
+        },
+        "emerald": {
+          "base": 500000,
+          "added": {
+            "ENCHANTMENT_FEATHER_FALLING_6": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_6": 0,
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_1": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_SOUL_EATER_1": 500000,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "HOT_POTATO_BOOK": 0,
+            "PRECURSOR_GEAR": 0,
+            "SHARD_APEX_DRAGON": 0,
+            "SHARD_POWER_DRAGON": 0,
+            "WITHER_BLOOD": 2000000,
+            "WITHER_BOOTS": 2000000,
+            "WITHER_CATALYST": 500000,
+            "WITHER_CLOAK": 4000000,
+            "WITHER_HELMET": 3500000,
+            "WITHER_LEGGINGS": 5500000
+          }
+        },
+        "obsidian": {
+          "base": 1000000,
+          "added": {
+            "ENCHANTMENT_REJUVENATE_2": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_2": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_1": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_2": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_1": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_1": 0,
+            "ENCHANTMENT_ULTIMATE_ONE_FOR_ALL_1": 1000000,
+            "ENCHANTMENT_ULTIMATE_SOUL_EATER_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_1": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FIFTH_MASTER_STAR": 8000000,
+            "FUMING_POTATO_BOOK": 0,
+            "HOT_POTATO_BOOK": 0,
+            "MASTER_SKULL_TIER_4": 7000000,
+            "PRECURSOR_GEAR": 0,
+            "RECOMBOBULATOR_3000": 5000000,
+            "SHARD_APEX_DRAGON": 0,
+            "SHARD_POWER_DRAGON": 0,
+            "SHARD_WITHER": 0,
+            "WITHER_BLOOD": 1500000,
+            "WITHER_BOOTS": 1500000,
+            "WITHER_CATALYST": 0,
+            "WITHER_CHESTPLATE": 9000000,
+            "WITHER_CLOAK": 3500000,
+            "WITHER_HELMET": 3000000,
+            "WITHER_LEGGINGS": 5000000
+          }
+        },
+        "bedrock": {
+          "base": 2000000,
+          "added": {
+            "AUTO_RECOMBOBULATOR": 8000000,
+            "DARK_CLAYMORE": 148000000,
+            "DYE_NECRON": 0,
+            "ENCHANTMENT_FEATHER_FALLING_7": 0,
+            "ENCHANTMENT_INFINITE_QUIVER_7": 0,
+            "ENCHANTMENT_REJUVENATE_3": 0,
+            "ENCHANTMENT_THUNDERLORD_7": 0,
+            "ENCHANTMENT_ULTIMATE_BANK_3": 0,
+            "ENCHANTMENT_ULTIMATE_COMBO_2": 0,
+            "ENCHANTMENT_ULTIMATE_JERRY_3": 0,
+            "ENCHANTMENT_ULTIMATE_LAST_STAND_2": 0,
+            "ENCHANTMENT_ULTIMATE_NO_PAIN_NO_GAIN_2": 0,
+            "ENCHANTMENT_ULTIMATE_ONE_FOR_ALL_1": 0,
+            "ENCHANTMENT_ULTIMATE_SOUL_EATER_1": 0,
+            "ENCHANTMENT_ULTIMATE_WISDOM_2": 0,
+            "ENCHANTMENT_ULTIMATE_WISE_2": 0,
+            "ESSENCE_UNDEAD": 0,
+            "ESSENCE_WITHER": 0,
+            "FIFTH_MASTER_STAR": 7000000,
+            "FUMING_POTATO_BOOK": 0,
+            "GOLDOR_THE_FISH": 0,
+            "HOT_POTATO_BOOK": 0,
+            "IMPLOSION_SCROLL": 48000000,
+            "MASTER_SKULL_TIER_5": 30000000,
+            "MAXOR_THE_FISH": 0,
+            "NECRON_HANDLE": 98000000,
+            "PRECURSOR_GEAR": 0,
+            "RECOMBOBULATOR_3000": 4000000,
+            "SHADOW_WARP_SCROLL": 48000000,
+            "SHARD_APEX_DRAGON": 0,
+            "SHARD_POWER_DRAGON": 0,
+            "STORM_THE_FISH": 0,
+            "WITHER_BLOOD": 1000000,
+            "WITHER_BOOTS": 500000,
+            "WITHER_CATALYST": 0,
+            "WITHER_CHESTPLATE": 8000000,
+            "WITHER_CLOAK": 2500000,
+            "WITHER_HELMET": 2000000,
+            "WITHER_LEGGINGS": 4000000,
+            "WITHER_SHIELD_SCROLL": 48000000
+          }
+        }
+      }
+    }
+  }
+}

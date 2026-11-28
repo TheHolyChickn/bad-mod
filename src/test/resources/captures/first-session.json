@@ -1,0 +1,6598 @@
+[
+  {
+    "capture": "menu-0001.json",
+    "title": "Croesus",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "Croesus",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "Master Mode The Catacombs",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Completed: 3 mins ago",
+          "No chests opened yet!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "Master Mode The Catacombs",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Completed: 32 mins ago",
+          "No chests opened yet!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 12,
+        "name": "Master Mode The Catacombs",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Completed: 40 mins ago",
+          "No chests opened yet!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 13,
+        "name": "Master Mode The Catacombs",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Completed: 1 hour ago",
+          "No chests opened yet!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 36,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 44,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 45,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 46,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 47,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 48,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 49,
+        "name": "Close",
+        "count": 1,
+        "minecraftId": "minecraft:barrier",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 50,
+        "name": "Filter",
+        "count": 1,
+        "minecraftId": "minecraft:ender_eye",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 51,
+        "name": "Filter",
+        "count": 1,
+        "minecraftId": "minecraft:ender_eye",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 52,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 53,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  },
+  {
+    "capture": "menu-0002.json",
+    "title": "Master Catacombs - Floor VI",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "Wood",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Feather Falling VI)",
+          "Enchanted Book (Infinite Quiver VI)",
+          "Undead Essence x38",
+          "Wither Essence x31",
+          "",
+          "Cost",
+          "FREE",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 12,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 13,
+        "name": "Gold",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Feather Falling VI)",
+          "Enchanted Book (Bank I)",
+          "Undead Essence x60",
+          "Wither Essence x42",
+          "",
+          "Cost",
+          "100,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 14,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 15,
+        "name": "Diamond",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Feather Falling VI)",
+          "Enchanted Book (Ultimate Wise I)",
+          "Enchanted Book (Combo I)",
+          "Undead Essence x80",
+          "Wither Essence x52",
+          "",
+          "Cost",
+          "250,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 16,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 19,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 20,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 21,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 22,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 23,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 24,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 25,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 28,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 29,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 30,
+        "name": "Go Back",
+        "count": 1,
+        "minecraftId": "minecraft:arrow",
+        "lore": [
+          "To Croesus"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 31,
+        "name": "Close",
+        "count": 1,
+        "minecraftId": "minecraft:barrier",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 32,
+        "name": "Chest Modifiers",
+        "count": 1,
+        "minecraftId": "minecraft:redstone_torch",
+        "lore": [
+          "These consumables can be used on",
+          "your chests once per run!",
+          "",
+          "Available Modifiers:",
+          " Kismet Feather",
+          " Dungeon Chest Key"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 33,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 34,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  },
+  {
+    "capture": "menu-0003.json",
+    "title": "Diamond",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "Enchanted Book",
+        "count": 1,
+        "minecraftId": "minecraft:enchanted_book",
+        "lore": [
+          "Combinable in Anvil",
+          "",
+          "Feather Falling VI",
+          "Increases how high you can fall",
+          "before taking fall damage by 6 and",
+          "reduces fall damage by 30%.",
+          "",
+          "Applicable on: Boots",
+          "Apply Cost: 60 Exp Levels",
+          "",
+          "RARE",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {
+          "enchantments": {
+            "feather_falling": 6
+          },
+          "id": "ENCHANTED_BOOK"
+        }
+      },
+      {
+        "slot": 12,
+        "name": "Enchanted Book",
+        "count": 1,
+        "minecraftId": "minecraft:enchanted_book",
+        "lore": [
+          "Combinable in Anvil",
+          "",
+          "Ultimate Wise I",
+          "Reduces the ability mana cost of this",
+          "item by 10%.",
+          "",
+          "You can only have 1 Ultimate",
+          "Enchantment on an item!",
+          "",
+          "Applicable on: Held Item, Precursor",
+          "Eye",
+          "Apply Cost: 50 Exp Levels",
+          "",
+          "COMMON",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {
+          "enchantments": {
+            "ultimate_wise": 1
+          },
+          "id": "ENCHANTED_BOOK"
+        }
+      },
+      {
+        "slot": 13,
+        "name": "Enchanted Book",
+        "count": 1,
+        "minecraftId": "minecraft:enchanted_book",
+        "lore": [
+          "Combinable in Anvil",
+          "",
+          "Combo I",
+          "Increases your damage by +1% per",
+          "kill up to 2 kills within 2s.",
+          "",
+          "You can only have 1 Ultimate",
+          "Enchantment on an item!",
+          "",
+          "Applicable on: Melee Weapon",
+          "Apply Cost: 50 Exp Levels",
+          "",
+          "COMMON",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {
+          "enchantments": {
+            "ultimate_combo": 1
+          },
+          "id": "ENCHANTED_BOOK"
+        }
+      },
+      {
+        "slot": 14,
+        "name": "Undead Essence x80",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Undead Essence can be used to",
+          "convert some items into Dungeon",
+          "items and upgrade them!",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 15,
+        "name": "Wither Essence x52",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Wither Essence can be used to",
+          "convert some items into Dungeon",
+          "items and upgrade them!",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 16,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 19,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 20,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 21,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 22,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 23,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 24,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 25,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 28,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 29,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 30,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 31,
+        "name": "Open Reward Chest",
+        "count": 1,
+        "minecraftId": "minecraft:chest",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Feather Falling VI)",
+          "Enchanted Book (Ultimate Wise I)",
+          "Enchanted Book (Combo I)",
+          "Undead Essence x80",
+          "Wither Essence x52",
+          "",
+          "Cost",
+          "250,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 32,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 33,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 34,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 36,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 37,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 38,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 39,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 40,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 41,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 42,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 43,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 44,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 45,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 46,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 47,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 48,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 49,
+        "name": "Go Back",
+        "count": 1,
+        "minecraftId": "minecraft:arrow",
+        "lore": [
+          "To Master Catacombs - Floor VI"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 50,
+        "name": "Reroll Chest",
+        "count": 1,
+        "minecraftId": "minecraft:feather",
+        "lore": [
+          "Consume a Kismet Feather to reroll",
+          "the loot in this chest.",
+          "",
+          "You may only use a feather once",
+          "per run/chest where applicable.",
+          "",
+          "Click to reroll this chest!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 51,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 52,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 53,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  },
+  {
+    "capture": "menu-0004.json",
+    "title": "Master Catacombs - Floor VI",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "Wood",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Feather Falling VI)",
+          "Enchanted Book (Infinite Quiver VI)",
+          "Undead Essence x38",
+          "Wither Essence x31",
+          "",
+          "Cost",
+          "FREE",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 12,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 13,
+        "name": "Gold",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Feather Falling VI)",
+          "Enchanted Book (Bank I)",
+          "Undead Essence x60",
+          "Wither Essence x42",
+          "",
+          "Cost",
+          "100,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 14,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 15,
+        "name": "Diamond",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Feather Falling VI)",
+          "Enchanted Book (Ultimate Wise I)",
+          "Enchanted Book (Combo I)",
+          "Undead Essence x80",
+          "Wither Essence x52",
+          "",
+          "Cost",
+          "250,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 16,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 19,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 20,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 21,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 22,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 23,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 24,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 25,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 28,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 29,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 30,
+        "name": "Go Back",
+        "count": 1,
+        "minecraftId": "minecraft:arrow",
+        "lore": [
+          "To Croesus"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 31,
+        "name": "Close",
+        "count": 1,
+        "minecraftId": "minecraft:barrier",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 32,
+        "name": "Chest Modifiers",
+        "count": 1,
+        "minecraftId": "minecraft:redstone_torch",
+        "lore": [
+          "These consumables can be used on",
+          "your chests once per run!",
+          "",
+          "Available Modifiers:",
+          " Kismet Feather",
+          " Dungeon Chest Key"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 33,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 34,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  },
+  {
+    "capture": "menu-0005.json",
+    "title": "Croesus",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "Croesus",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "Master Mode The Catacombs",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Completed: 3 mins ago",
+          "No chests opened yet!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "Master Mode The Catacombs",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Completed: 32 mins ago",
+          "No chests opened yet!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 12,
+        "name": "Master Mode The Catacombs",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Completed: 40 mins ago",
+          "No chests opened yet!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 13,
+        "name": "Master Mode The Catacombs",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Completed: 1 hour ago",
+          "No chests opened yet!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 36,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 44,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 45,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 46,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 47,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 48,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 49,
+        "name": "Close",
+        "count": 1,
+        "minecraftId": "minecraft:barrier",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 50,
+        "name": "Filter",
+        "count": 1,
+        "minecraftId": "minecraft:ender_eye",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 51,
+        "name": "Filter",
+        "count": 1,
+        "minecraftId": "minecraft:ender_eye",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 52,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 53,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  },
+  {
+    "capture": "menu-0006.json",
+    "title": "Master Catacombs - Floor VI",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "Wood",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Feather Falling VI)",
+          "Enchanted Book (Bank I)",
+          "Undead Essence x47",
+          "Wither Essence x32",
+          "",
+          "Cost",
+          "FREE",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "Gold",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Bank I)",
+          "Enchanted Book (Rejuvenate I)",
+          "Enchanted Book (Infinite Quiver VI)",
+          "Undead Essence x72",
+          "Wither Essence x37",
+          "",
+          "Cost",
+          "100,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 12,
+        "name": "Diamond",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Wisdom I)",
+          "Enchanted Book (Bank I)",
+          "Enchanted Book (Ultimate Wise I)",
+          "Undead Essence x86",
+          "Wither Essence x56",
+          "",
+          "Cost",
+          "250,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 13,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 14,
+        "name": "Emerald",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Giant Tooth",
+          "Enchanted Book (Rejuvenate II)",
+          "Enchanted Book (Infinite Quiver VI)",
+          "Undead Essence x107",
+          "Wither Essence x62",
+          "",
+          "Cost",
+          "500,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 15,
+        "name": "Obsidian",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (No Pain No Gain I)",
+          "Enchanted Book (Rejuvenate II)",
+          "Hot Potato Book",
+          "Undead Essence x116",
+          "Wither Essence x79",
+          "",
+          "Cost",
+          "1,000,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 16,
+        "name": "Bedrock",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Necromancer Lord Leggings",
+          "Giant Tooth",
+          "Undead Essence x136",
+          "Wither Essence x95",
+          "",
+          "Cost",
+          "4,000,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 19,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 20,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 21,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 22,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 23,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 24,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 25,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 28,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 29,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 30,
+        "name": "Go Back",
+        "count": 1,
+        "minecraftId": "minecraft:arrow",
+        "lore": [
+          "To Croesus"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 31,
+        "name": "Close",
+        "count": 1,
+        "minecraftId": "minecraft:barrier",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 32,
+        "name": "Chest Modifiers",
+        "count": 1,
+        "minecraftId": "minecraft:redstone_torch",
+        "lore": [
+          "These consumables can be used on",
+          "your chests once per run!",
+          "",
+          "Available Modifiers:",
+          " Kismet Feather",
+          " Dungeon Chest Key"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 33,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 34,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  },
+  {
+    "capture": "menu-0007.json",
+    "title": "Bedrock",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "Necromancer Lord Leggings",
+        "count": 1,
+        "minecraftId": "minecraft:leather_leggings",
+        "lore": [
+          "Gear Score: 720 (4125)",
+          "Health: +250 (+1,475)",
+          "Defense: +220 (+1,298)",
+          "Intelligence: +10 (+59)",
+          "Gemstones: [\u2694]",
+          "",
+          "Full Set Bonus: Soul Whisper (0/4)",
+          "Increase the damage of your",
+          "necromancer summoned mobs by 20%.",
+          "",
+          "Allows the wearer to store and",
+          "summon an additional 1 souls in their",
+          "necromancer weapon.",
+          "",
+          "This item can be reforged!",
+          "LEGENDARY DUNGEON LEGGINGS",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {
+          "id": "NECROMANCER_LORD_LEGGINGS"
+        }
+      },
+      {
+        "slot": 12,
+        "name": "Giant Tooth",
+        "count": 1,
+        "minecraftId": "minecraft:paper",
+        "lore": [
+          "Reforge Stone",
+          "Combinable in Anvil",
+          "",
+          "Applies the Giant reforge when",
+          "combined with Armor.",
+          "",
+          "Super clean, great hygiene.",
+          "",
+          "Grants the following stats that scale",
+          "with the item's rarity:",
+          " \ue010 Health",
+          "",
+          "Right-click to view rarity scaling!",
+          "",
+          "EPIC REFORGE STONE",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {
+          "id": "GIANT_TOOTH"
+        }
+      },
+      {
+        "slot": 13,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:gray_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 14,
+        "name": "Undead Essence x136",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Undead Essence can be used to",
+          "convert some items into Dungeon",
+          "items and upgrade them!",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 15,
+        "name": "Wither Essence x95",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Wither Essence can be used to",
+          "convert some items into Dungeon",
+          "items and upgrade them!",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 16,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 19,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 20,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 21,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 22,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 23,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 24,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 25,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 28,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 29,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 30,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 31,
+        "name": "Open Reward Chest",
+        "count": 1,
+        "minecraftId": "minecraft:chest",
+        "lore": [
+          "Contents",
+          "Necromancer Lord Leggings",
+          "Giant Tooth",
+          "Undead Essence x136",
+          "Wither Essence x95",
+          "",
+          "Cost",
+          "4,000,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 32,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 33,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 34,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 36,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 37,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 38,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 39,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 40,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 41,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 42,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 43,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 44,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 45,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 46,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 47,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 48,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 49,
+        "name": "Go Back",
+        "count": 1,
+        "minecraftId": "minecraft:arrow",
+        "lore": [
+          "To Master Catacombs - Floor VI"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 50,
+        "name": "Reroll Chest",
+        "count": 1,
+        "minecraftId": "minecraft:feather",
+        "lore": [
+          "Consume a Kismet Feather to reroll",
+          "the loot in this chest.",
+          "",
+          "You may only use a feather once",
+          "per run/chest where applicable.",
+          "",
+          "Click to reroll this chest!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 51,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 52,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 53,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  },
+  {
+    "capture": "menu-0008.json",
+    "title": "Master Catacombs - Floor VI",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "Wood",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Feather Falling VI)",
+          "Enchanted Book (Bank I)",
+          "Undead Essence x47",
+          "Wither Essence x32",
+          "",
+          "Cost",
+          "FREE",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "Gold",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Bank I)",
+          "Enchanted Book (Rejuvenate I)",
+          "Enchanted Book (Infinite Quiver VI)",
+          "Undead Essence x72",
+          "Wither Essence x37",
+          "",
+          "Cost",
+          "100,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 12,
+        "name": "Diamond",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Wisdom I)",
+          "Enchanted Book (Bank I)",
+          "Enchanted Book (Ultimate Wise I)",
+          "Undead Essence x86",
+          "Wither Essence x56",
+          "",
+          "Cost",
+          "250,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 13,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 14,
+        "name": "Emerald",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Giant Tooth",
+          "Enchanted Book (Rejuvenate II)",
+          "Enchanted Book (Infinite Quiver VI)",
+          "Undead Essence x107",
+          "Wither Essence x62",
+          "",
+          "Cost",
+          "500,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 15,
+        "name": "Obsidian",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (No Pain No Gain I)",
+          "Enchanted Book (Rejuvenate II)",
+          "Hot Potato Book",
+          "Undead Essence x116",
+          "Wither Essence x79",
+          "",
+          "Cost",
+          "1,000,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 16,
+        "name": "Bedrock",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Necromancer Lord Leggings",
+          "Giant Tooth",
+          "Undead Essence x136",
+          "Wither Essence x95",
+          "",
+          "Cost",
+          "4,000,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 19,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 20,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 21,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 22,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 23,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 24,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 25,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 28,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 29,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 30,
+        "name": "Go Back",
+        "count": 1,
+        "minecraftId": "minecraft:arrow",
+        "lore": [
+          "To Croesus"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 31,
+        "name": "Close",
+        "count": 1,
+        "minecraftId": "minecraft:barrier",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 32,
+        "name": "Chest Modifiers",
+        "count": 1,
+        "minecraftId": "minecraft:redstone_torch",
+        "lore": [
+          "These consumables can be used on",
+          "your chests once per run!",
+          "",
+          "Available Modifiers:",
+          " Kismet Feather",
+          " Dungeon Chest Key"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 33,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 34,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  },
+  {
+    "capture": "menu-0009.json",
+    "title": "Obsidian",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "Enchanted Book",
+        "count": 1,
+        "minecraftId": "minecraft:enchanted_book",
+        "lore": [
+          "Combinable in Anvil",
+          "",
+          "No Pain No Gain I",
+          "You have 20% chance to gain 10",
+          "experience orbs every time you take",
+          "hits from mobs.",
+          "",
+          "You can only have 1 Ultimate",
+          "Enchantment on an item!",
+          "",
+          "Applicable on: Armor",
+          "Apply Cost: 50 Exp Levels",
+          "",
+          "COMMON",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {
+          "enchantments": {
+            "ultimate_no_pain_no_gain": 1
+          },
+          "id": "ENCHANTED_BOOK"
+        }
+      },
+      {
+        "slot": 12,
+        "name": "Enchanted Book",
+        "count": 1,
+        "minecraftId": "minecraft:enchanted_book",
+        "lore": [
+          "Combinable in Anvil",
+          "",
+          "Rejuvenate II",
+          "Grants +2\ue011 Health Regen.",
+          "",
+          "Applicable on: Armor",
+          "Apply Cost: 20 Exp Levels",
+          "",
+          "COMMON",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {
+          "enchantments": {
+            "rejuvenate": 2
+          },
+          "id": "ENCHANTED_BOOK"
+        }
+      },
+      {
+        "slot": 13,
+        "name": "Hot Potato Book",
+        "count": 1,
+        "minecraftId": "minecraft:book",
+        "lore": [
+          "Combinable in Anvil",
+          "",
+          "When applied to armor, grants +2\ue008",
+          "Defense and +4\ue010 Health.",
+          "",
+          "When applied to weapons, grants",
+          "+2\ue00d Strength and +2\ue050 Damage.",
+          "",
+          "This can be applied to an item up to",
+          "10 times!",
+          "",
+          "EPIC",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {
+          "id": "HOT_POTATO_BOOK"
+        }
+      },
+      {
+        "slot": 14,
+        "name": "Undead Essence x116",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Undead Essence can be used to",
+          "convert some items into Dungeon",
+          "items and upgrade them!",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 15,
+        "name": "Wither Essence x79",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Wither Essence can be used to",
+          "convert some items into Dungeon",
+          "items and upgrade them!",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 16,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 19,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 20,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 21,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 22,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 23,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 24,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 25,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 28,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 29,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 30,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 31,
+        "name": "Open Reward Chest",
+        "count": 1,
+        "minecraftId": "minecraft:chest",
+        "lore": [
+          "Contents",
+          "Enchanted Book (No Pain No Gain I)",
+          "Enchanted Book (Rejuvenate II)",
+          "Hot Potato Book",
+          "Undead Essence x116",
+          "Wither Essence x79",
+          "",
+          "Cost",
+          "1,000,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 32,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 33,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 34,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 36,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 37,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 38,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 39,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 40,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 41,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 42,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 43,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 44,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 45,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 46,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 47,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 48,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 49,
+        "name": "Go Back",
+        "count": 1,
+        "minecraftId": "minecraft:arrow",
+        "lore": [
+          "To Master Catacombs - Floor VI"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 50,
+        "name": "Reroll Chest",
+        "count": 1,
+        "minecraftId": "minecraft:feather",
+        "lore": [
+          "Consume a Kismet Feather to reroll",
+          "the loot in this chest.",
+          "",
+          "You may only use a feather once",
+          "per run/chest where applicable.",
+          "",
+          "Click to reroll this chest!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 51,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 52,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 53,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  },
+  {
+    "capture": "menu-0010.json",
+    "title": "Master Catacombs - Floor VI",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "Wood",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Feather Falling VI)",
+          "Enchanted Book (Bank I)",
+          "Undead Essence x47",
+          "Wither Essence x32",
+          "",
+          "Cost",
+          "FREE",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "Gold",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Bank I)",
+          "Enchanted Book (Rejuvenate I)",
+          "Enchanted Book (Infinite Quiver VI)",
+          "Undead Essence x72",
+          "Wither Essence x37",
+          "",
+          "Cost",
+          "100,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 12,
+        "name": "Diamond",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Wisdom I)",
+          "Enchanted Book (Bank I)",
+          "Enchanted Book (Ultimate Wise I)",
+          "Undead Essence x86",
+          "Wither Essence x56",
+          "",
+          "Cost",
+          "250,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 13,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 14,
+        "name": "Emerald",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Giant Tooth",
+          "Enchanted Book (Rejuvenate II)",
+          "Enchanted Book (Infinite Quiver VI)",
+          "Undead Essence x107",
+          "Wither Essence x62",
+          "",
+          "Cost",
+          "500,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 15,
+        "name": "Obsidian",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (No Pain No Gain I)",
+          "Enchanted Book (Rejuvenate II)",
+          "Hot Potato Book",
+          "Undead Essence x116",
+          "Wither Essence x79",
+          "",
+          "Cost",
+          "1,000,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 16,
+        "name": "Bedrock",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Necromancer Lord Leggings",
+          "Giant Tooth",
+          "Undead Essence x136",
+          "Wither Essence x95",
+          "",
+          "Cost",
+          "4,000,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 19,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 20,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 21,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 22,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 23,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 24,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 25,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 28,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 29,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 30,
+        "name": "Go Back",
+        "count": 1,
+        "minecraftId": "minecraft:arrow",
+        "lore": [
+          "To Croesus"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 31,
+        "name": "Close",
+        "count": 1,
+        "minecraftId": "minecraft:barrier",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 32,
+        "name": "Chest Modifiers",
+        "count": 1,
+        "minecraftId": "minecraft:redstone_torch",
+        "lore": [
+          "These consumables can be used on",
+          "your chests once per run!",
+          "",
+          "Available Modifiers:",
+          " Kismet Feather",
+          " Dungeon Chest Key"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 33,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 34,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  },
+  {
+    "capture": "menu-0011.json",
+    "title": "Diamond",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "Enchanted Book",
+        "count": 1,
+        "minecraftId": "minecraft:enchanted_book",
+        "lore": [
+          "Combinable in Anvil",
+          "",
+          "Wisdom I",
+          "Gain 1 Intelligence for every 5",
+          "levels of exp you have on you.",
+          "Capped at 20 Intelligence.",
+          "",
+          "You can only have 1 Ultimate",
+          "Enchantment on an item!",
+          "",
+          "Applicable on: Armor",
+          "Apply Cost: 50 Exp Levels",
+          "",
+          "COMMON",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {
+          "enchantments": {
+            "ultimate_wisdom": 1
+          },
+          "id": "ENCHANTED_BOOK"
+        }
+      },
+      {
+        "slot": 12,
+        "name": "Enchanted Book",
+        "count": 1,
+        "minecraftId": "minecraft:enchanted_book",
+        "lore": [
+          "Combinable in Anvil",
+          "",
+          "Bank I",
+          "Saves 10% of your coins on death.",
+          "Additionally, enemies drop +0.5 coins",
+          "when killed.",
+          "",
+          "You can only have 1 Ultimate",
+          "Enchantment on an item!",
+          "",
+          "Applicable on: Armor",
+          "Apply Cost: 50 Exp Levels",
+          "",
+          "COMMON",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {
+          "enchantments": {
+            "ultimate_bank": 1
+          },
+          "id": "ENCHANTED_BOOK"
+        }
+      },
+      {
+        "slot": 13,
+        "name": "Enchanted Book",
+        "count": 1,
+        "minecraftId": "minecraft:enchanted_book",
+        "lore": [
+          "Combinable in Anvil",
+          "",
+          "Ultimate Wise I",
+          "Reduces the ability mana cost of this",
+          "item by 10%.",
+          "",
+          "You can only have 1 Ultimate",
+          "Enchantment on an item!",
+          "",
+          "Applicable on: Held Item, Precursor",
+          "Eye",
+          "Apply Cost: 50 Exp Levels",
+          "",
+          "COMMON",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {
+          "enchantments": {
+            "ultimate_wise": 1
+          },
+          "id": "ENCHANTED_BOOK"
+        }
+      },
+      {
+        "slot": 14,
+        "name": "Undead Essence x86",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Undead Essence can be used to",
+          "convert some items into Dungeon",
+          "items and upgrade them!",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 15,
+        "name": "Wither Essence x56",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Wither Essence can be used to",
+          "convert some items into Dungeon",
+          "items and upgrade them!",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 16,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 19,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 20,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 21,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 22,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 23,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 24,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 25,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 28,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 29,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 30,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 31,
+        "name": "Open Reward Chest",
+        "count": 1,
+        "minecraftId": "minecraft:chest",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Wisdom I)",
+          "Enchanted Book (Bank I)",
+          "Enchanted Book (Ultimate Wise I)",
+          "Undead Essence x86",
+          "Wither Essence x56",
+          "",
+          "Cost",
+          "250,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 32,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 33,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 34,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 36,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 37,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 38,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 39,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 40,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 41,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 42,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 43,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 44,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 45,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 46,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 47,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 48,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 49,
+        "name": "Go Back",
+        "count": 1,
+        "minecraftId": "minecraft:arrow",
+        "lore": [
+          "To Master Catacombs - Floor VI"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 50,
+        "name": "Reroll Chest",
+        "count": 1,
+        "minecraftId": "minecraft:feather",
+        "lore": [
+          "Consume a Kismet Feather to reroll",
+          "the loot in this chest.",
+          "",
+          "You may only use a feather once",
+          "per run/chest where applicable.",
+          "",
+          "Click to reroll this chest!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 51,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 52,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 53,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  },
+  {
+    "capture": "menu-0012.json",
+    "title": "Master Catacombs - Floor VI",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "Wood",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Feather Falling VI)",
+          "Enchanted Book (Bank I)",
+          "Undead Essence x47",
+          "Wither Essence x32",
+          "",
+          "Cost",
+          "FREE",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "Gold",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Bank I)",
+          "Enchanted Book (Rejuvenate I)",
+          "Enchanted Book (Infinite Quiver VI)",
+          "Undead Essence x72",
+          "Wither Essence x37",
+          "",
+          "Cost",
+          "100,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 12,
+        "name": "Diamond",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Wisdom I)",
+          "Enchanted Book (Bank I)",
+          "Enchanted Book (Ultimate Wise I)",
+          "Undead Essence x86",
+          "Wither Essence x56",
+          "",
+          "Cost",
+          "250,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 13,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 14,
+        "name": "Emerald",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Giant Tooth",
+          "Enchanted Book (Rejuvenate II)",
+          "Enchanted Book (Infinite Quiver VI)",
+          "Undead Essence x107",
+          "Wither Essence x62",
+          "",
+          "Cost",
+          "500,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 15,
+        "name": "Obsidian",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (No Pain No Gain I)",
+          "Enchanted Book (Rejuvenate II)",
+          "Hot Potato Book",
+          "Undead Essence x116",
+          "Wither Essence x79",
+          "",
+          "Cost",
+          "1,000,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 16,
+        "name": "Bedrock",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Necromancer Lord Leggings",
+          "Giant Tooth",
+          "Undead Essence x136",
+          "Wither Essence x95",
+          "",
+          "Cost",
+          "4,000,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 19,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 20,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 21,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 22,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 23,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 24,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 25,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 28,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 29,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 30,
+        "name": "Go Back",
+        "count": 1,
+        "minecraftId": "minecraft:arrow",
+        "lore": [
+          "To Croesus"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 31,
+        "name": "Close",
+        "count": 1,
+        "minecraftId": "minecraft:barrier",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 32,
+        "name": "Chest Modifiers",
+        "count": 1,
+        "minecraftId": "minecraft:redstone_torch",
+        "lore": [
+          "These consumables can be used on",
+          "your chests once per run!",
+          "",
+          "Available Modifiers:",
+          " Kismet Feather",
+          " Dungeon Chest Key"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 33,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 34,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  },
+  {
+    "capture": "menu-0013.json",
+    "title": "Croesus",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "Croesus",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "Master Mode The Catacombs",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Completed: 3 mins ago",
+          "No chests opened yet!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "Master Mode The Catacombs",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Completed: 32 mins ago",
+          "No chests opened yet!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 12,
+        "name": "Master Mode The Catacombs",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Completed: 40 mins ago",
+          "No chests opened yet!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 13,
+        "name": "Master Mode The Catacombs",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Completed: 1 hour ago",
+          "No chests opened yet!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 36,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 44,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 45,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 46,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 47,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 48,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 49,
+        "name": "Close",
+        "count": 1,
+        "minecraftId": "minecraft:barrier",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 50,
+        "name": "Filter",
+        "count": 1,
+        "minecraftId": "minecraft:ender_eye",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 51,
+        "name": "Filter",
+        "count": 1,
+        "minecraftId": "minecraft:ender_eye",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 52,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 53,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  },
+  {
+    "capture": "menu-0014.json",
+    "title": "Croesus",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "Croesus",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "Master Mode The Catacombs",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Completed: 3 mins ago",
+          "No chests opened yet!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "Master Mode The Catacombs",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Completed: 32 mins ago",
+          "No chests opened yet!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 12,
+        "name": "Master Mode The Catacombs",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Completed: 40 mins ago",
+          "No chests opened yet!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 13,
+        "name": "Master Mode The Catacombs",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Completed: 1 hour ago",
+          "No chests opened yet!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 36,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 44,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 45,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 46,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 47,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 48,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 49,
+        "name": "Close",
+        "count": 1,
+        "minecraftId": "minecraft:barrier",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 50,
+        "name": "Filter",
+        "count": 1,
+        "minecraftId": "minecraft:ender_eye",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 51,
+        "name": "Filter",
+        "count": 1,
+        "minecraftId": "minecraft:ender_eye",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 52,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 53,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  },
+  {
+    "capture": "menu-0015.json",
+    "title": "Master Catacombs - Floor VII",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 12,
+        "name": "Wood",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Feather Falling VI)",
+          "Enchanted Book (Infinite Quiver VI)",
+          "Undead Essence x43",
+          "Wither Essence x32",
+          "",
+          "Cost",
+          "FREE",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 13,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 14,
+        "name": "Gold",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Feather Falling VI)",
+          "Enchanted Book (Bank I)",
+          "Undead Essence x59",
+          "Wither Essence x45",
+          "",
+          "Cost",
+          "100,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 15,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 16,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 19,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 20,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 21,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 22,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 23,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 24,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 25,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 28,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 29,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 30,
+        "name": "Go Back",
+        "count": 1,
+        "minecraftId": "minecraft:arrow",
+        "lore": [
+          "To Croesus"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 31,
+        "name": "Close",
+        "count": 1,
+        "minecraftId": "minecraft:barrier",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 32,
+        "name": "Chest Modifiers",
+        "count": 1,
+        "minecraftId": "minecraft:redstone_torch",
+        "lore": [
+          "These consumables can be used on",
+          "your chests once per run!",
+          "",
+          "Available Modifiers:",
+          " Kismet Feather",
+          " Dungeon Chest Key"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 33,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 34,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  },
+  {
+    "capture": "menu-0016.json",
+    "title": "Master Catacombs - Floor VII",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 12,
+        "name": "Wood",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Feather Falling VI)",
+          "Enchanted Book (Infinite Quiver VI)",
+          "Undead Essence x43",
+          "Wither Essence x32",
+          "",
+          "Cost",
+          "FREE",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 13,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 15,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 16,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 19,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 20,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 21,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 22,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 23,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 24,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 25,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 28,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 29,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 30,
+        "name": "Go Back",
+        "count": 1,
+        "minecraftId": "minecraft:arrow",
+        "lore": [
+          "To Croesus"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 31,
+        "name": "Close",
+        "count": 1,
+        "minecraftId": "minecraft:barrier",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 32,
+        "name": "Chest Modifiers",
+        "count": 1,
+        "minecraftId": "minecraft:redstone_torch",
+        "lore": [
+          "These consumables can be used on",
+          "your chests once per run!",
+          "",
+          "Available Modifiers:",
+          " Kismet Feather",
+          " Dungeon Chest Key"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 33,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 34,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  },
+  {
+    "capture": "menu-0017.json",
+    "title": "Gold",
+    "slots": [
+      {
+        "slot": 0,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 1,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 2,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 3,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 4,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 5,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 6,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 7,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 8,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 9,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 10,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 11,
+        "name": "Enchanted Book",
+        "count": 1,
+        "minecraftId": "minecraft:enchanted_book",
+        "lore": [
+          "Combinable in Anvil",
+          "",
+          "Feather Falling VI",
+          "Increases how high you can fall",
+          "before taking fall damage by 6 and",
+          "reduces fall damage by 30%.",
+          "",
+          "Applicable on: Boots",
+          "Apply Cost: 60 Exp Levels",
+          "",
+          "RARE",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {
+          "enchantments": {
+            "feather_falling": 6
+          },
+          "id": "ENCHANTED_BOOK"
+        }
+      },
+      {
+        "slot": 12,
+        "name": "Enchanted Book",
+        "count": 1,
+        "minecraftId": "minecraft:enchanted_book",
+        "lore": [
+          "Combinable in Anvil",
+          "",
+          "Bank I",
+          "Saves 10% of your coins on death.",
+          "Additionally, enemies drop +0.5 coins",
+          "when killed.",
+          "",
+          "You can only have 1 Ultimate",
+          "Enchantment on an item!",
+          "",
+          "Applicable on: Armor",
+          "Apply Cost: 50 Exp Levels",
+          "",
+          "COMMON",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {
+          "enchantments": {
+            "ultimate_bank": 1
+          },
+          "id": "ENCHANTED_BOOK"
+        }
+      },
+      {
+        "slot": 13,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:gray_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 14,
+        "name": "Undead Essence x59",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Undead Essence can be used to",
+          "convert some items into Dungeon",
+          "items and upgrade them!",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 15,
+        "name": "Wither Essence x45",
+        "count": 1,
+        "minecraftId": "minecraft:player_head",
+        "lore": [
+          "Wither Essence can be used to",
+          "convert some items into Dungeon",
+          "items and upgrade them!",
+          "",
+          "Click the chest below to purchase",
+          "these rewards!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 16,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 17,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 18,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 19,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 20,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 21,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 22,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 23,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 24,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 25,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 26,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 27,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 28,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 29,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 30,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 31,
+        "name": "Open Reward Chest",
+        "count": 1,
+        "minecraftId": "minecraft:chest",
+        "lore": [
+          "Contents",
+          "Enchanted Book (Feather Falling VI)",
+          "Enchanted Book (Bank I)",
+          "Undead Essence x59",
+          "Wither Essence x45",
+          "",
+          "Cost",
+          "100,000 Coins",
+          "",
+          "NOTE: Coins are withdrawn from your",
+          "bank if you don't have enough in",
+          "your purse.",
+          "",
+          "Click to open!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 32,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 33,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 34,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 35,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 36,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 37,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 38,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 39,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 40,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 41,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 42,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 43,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 44,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 45,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 46,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 47,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 48,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 49,
+        "name": "Go Back",
+        "count": 1,
+        "minecraftId": "minecraft:arrow",
+        "lore": [
+          "To Master Catacombs - Floor VII"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 50,
+        "name": "Reroll Chest",
+        "count": 1,
+        "minecraftId": "minecraft:feather",
+        "lore": [
+          "Consume a Kismet Feather to reroll",
+          "the loot in this chest.",
+          "",
+          "You may only use a feather once",
+          "per run/chest where applicable.",
+          "",
+          "Click to reroll this chest!"
+        ],
+        "customData": {}
+      },
+      {
+        "slot": 51,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 52,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      },
+      {
+        "slot": 53,
+        "name": "",
+        "count": 1,
+        "minecraftId": "minecraft:black_stained_glass_pane",
+        "lore": [],
+        "customData": {}
+      }
+    ]
+  }
+]
